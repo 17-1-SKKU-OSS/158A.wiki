@@ -1,5 +1,5 @@
 Welcome to the 158A wiki!
 
 
-GitHub Site : https://github.com/17-1-SKKU-OSS/158A <br />
+Team GitHub Site : https://github.com/17-1-SKKU-OSS/158A <br />
 Team Project Site : https://github.com/17-1-SKKU-OSS/adarkroom
